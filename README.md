@@ -8,7 +8,7 @@ An interactive Power BI dashboard for analysing Superstore sales performance, pr
 
 > This repository contains the completed `.pbix` report for exploring revenue, profit, profit margin, trends over time, and business performance across regions and product categories.
 
-![Superstore Sales & Performance Overview](dashboard overview.png)
+![Superstore Sales & Performance Overview](dashboard%20overview.png)
 
 ## Table of Contents
 
